@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and cache files
+build/
+dist/
+*.tmp
+*.log
+__pycache__/
+
+# Arduino generated files
+*.hex
+*.elf
+*.bin
+*.map
+
+# Local analysis workspace
+work/
+
